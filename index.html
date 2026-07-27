@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Instituto Gubernamental Perla del Ulúa</title>
+
+<style>
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#e6f2ff;
+    margin:0;
+    padding:0;
+}
+
+header{
+    background:#003366;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+header h1{
+    margin:0;
+    animation:aparecer 2s;
+}
+
+header h3{
+    animation:deslizar 2s;
+}
+
+nav{
+    background:#0059b3;
+    text-align:center;
+    padding:10px;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:yellow;
+    transform:scale(1.1);
+}
+
+.menu{
+    display:inline-block;
+    position:relative;
+}
+
+.menu button{
+    background:#0059b3;
+    color:white;
+    border:none;
+    padding:10px 15px;
+    font-weight:bold;
+    cursor:pointer;
+    border-radius:5px;
+    transition:.3s;
+}
+
+.menu button:hover{
+    background:#004080;
+    transform:scale(1.08);
+}
+
+.menu-contenido{
+    display:none;
+    position:absolute;
+    background:white;
+    min-width:180px;
+    box-shadow:0 0 10px gray;
+    border-radius:8px;
+}
+
+.menu-contenido a{
+    display:block;
+    color:black;
+    padding:10px;
+    text-decoration:none;
+}
+
+.menu-contenido a:hover{
+    background:#cce0ff;
+}
+
+.menu:hover .menu-contenido{
+    display:block;
+}
+
+.logo{
+    text-align:center;
+    margin-top:20px;
+}
+
+.logo img{
+    border-radius:15px;
+    box-shadow:0 0 10px gray;
+    animation:flotar 3s infinite ease-in-out;
+}
+
+.seccion{
+    background:white;
+    margin:20px;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 0 10px gray;
+    animation:subir 1s ease;
+    transition:.3s;
+}
+
+.seccion:hover{
+    transform:scale(1.02);
+    box-shadow:0 0 20px #3399ff;
+}
+
+.galeria{
+    text-align:center;
+}
+
+.galeria img{
+    width:250px;
+    height:150px;
+    margin:10px;
+    border-radius:10px;
+    box-shadow:0 0 8px gray;
+    transition:.4s;
+}
+
+.galeria img:hover{
+    transform:scale(1.1) rotate(3deg);
+}
+
+footer{
+    background:#003366;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:20px;
+}
+
+@keyframes aparecer{
+    from{opacity:0;}
+    to{opacity:1;}
+}
+
+@keyframes deslizar{
+    from{
+        transform:translateX(-120px);
+        opacity:0;
+    }
+    to{
+        transform:translateX(0);
+        opacity:1;
+    }
+}
+
+@keyframes subir{
+    from{
+        transform:translateY(40px);
+        opacity:0;
+    }
+    to{
+        transform:translateY(0);
+        opacity:1;
+    }
+}
+
+@keyframes flotar{
+    0%{transform:translateY(0);}
+    50%{transform:translateY(-10px);}
+    100%{transform:translateY(0);}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header id="inicio">
+    <h1>Instituto Gubernamental Perla del Ulúa</h1>
+    <h3>"Ciencia, Trabajo y Desarrollo"</h3>
+</header>
+
+<nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#historia">Historia</a>
+    <a href="#mision">Misión</a>
+    <a href="#vision">Visión</a>
+    <a href="#oferta">Oferta Académica</a>
+    <a href="#actividades">Actividades</a>
+    <a href="#galeria">Galería</a>
+    <a href="#contacto">Contacto</a>
+
+    <div class="menu">
+        <button>📱 Redes Sociales ▼</button>
+
+        <div class="menu-contenido">
+
+            <a href="https://wa.me/50498739411" target="_blank">
+                WhatsApp
+            </a>
+
+            <a href="https://www.instagram.com/" target="_blank">
+                Instagram
+            </a>
+
+        </div>
+    </div>
+
+</nav>
+
+<div class="logo">
+    <img src="logo IPU.jfif" width="350" height="220">
+</div>
+
+<div class="seccion" id="historia">
+
+    <h2>Historia</h2>
+
+    <p>
+        El Instituto Gubernamental Perla del Ulúa es una institución educativa
+        dedicada a la formación académica y técnica de jóvenes hondureños.
+        Nuestro instituto promueve la educación, los valores y el desarrollo
+        tecnológico para preparar estudiantes capaces de enfrentar los retos
+        del futuro.
+    </p>
+
+</div>
+
+<div class="seccion" id="mision">
+
+    <h2>Misión</h2>
+
+    <p>
+        Formar estudiantes responsables, creativos y preparados académicamente,
+        fomentando valores y conocimientos para contribuir al desarrollo del país.
+    </p>
+
+</div>
+
+<div class="seccion" id="vision">
+
+    <h2>Visión</h2>
+
+    <p>
+        Ser una institución líder en educación media, reconocida por su excelencia
+        académica y tecnológica.
+    </p>
+
+</div>
+
+<div class="seccion" id="oferta">
+
+    <h2>Oferta Académica</h2>
+
+    <ul>
+        <li>Bachillerato Técnico Profesional en Informática</li>
+        <li>Bachillerato Técnico Profesional en Administración de Empresas</li>
+        <li>Educación Media General</li>
+    </ul>
+
+</div>
+
+<div class="seccion" id="actividades">
+
+    <h2>Actividades Estudiantiles</h2>
+
+    <ol>
+        <li>Ferias científicas</li>
+        <li>Eventos deportivos</li>
+        <li>Desfiles patrios</li>
+        <li>Actividades culturales</li>
+        <li>Competencias académicas</li>
+    </ol>
+
+</div>
+
+<div class="seccion" id="galeria">
+
+    <h2>Galería</h2>
+
+    <div class="galeria">
+
+        <img src="iou.jpeg">
+
+        <img src="ipu.jpeg">
+
+        <img src="banner fondo.jpeg">
+
+    </div>
+
+</div>
+
+<div class="seccion" id="contacto">
+
+    <h2>Contacto</h2>
+
+    <p><b>📍 Dirección:</b> El Progreso, Yoro, Honduras</p>
+
+    <p><b>✉ Correo:</b> ipuperla@gmail.com</p>
+
+    <p><b>☎ Teléfono:</b> (+504) 9873-9411</p>
+
+</div>
+
+<footer>
+
+    <h3>© 2026 Instituto Gubernamental Perla del Ulúa</h3>
+
+</footer>
+
+</body>
+</html>
